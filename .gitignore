@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# But include these files
+!.gitignore
+!README.md
+!*.ipynb
+!*.pdf
+
+# Explicitly ignore common directories even if they match patterns
+.ipynb_checkpoints/
+__pycache__/
